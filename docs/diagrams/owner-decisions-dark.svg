@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1210" viewBox="0 0 1200 1210" role="img" aria-labelledby="title desc">
+<title id="title">When the owner gets asked</title>
+<desc id="desc">How a question reaches Tandem&#x27;s owner: the approval list, the decision card, and how each answer is recorded.</desc>
+<defs>
+<marker id="m-fwd" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#5ca2ff"/></marker>
+<marker id="m-loop" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#e0a23a"/></marker>
+<marker id="m-eject" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#ff7b72"/></marker>
+<marker id="m-learn" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#bd9cff"/></marker>
+<style>text{font-family:-apple-system, "Segoe UI", Helvetica, Arial, sans-serif}.h{font-size:32px;font-weight:700;fill:#e6edf3}.s{font-size:20px;font-weight:400;fill:#a3adb8}.t{font-size:20px;font-weight:700;fill:#e6edf3}.b{font-size:18px;font-weight:400;fill:#e6edf3}.m{font-size:18px;font-weight:400;fill:#a3adb8}.dt{font-size:18px;font-weight:700;fill:#e6edf3}.lf{font-size:18px;font-weight:700;fill:#5ca2ff}.ll{font-size:18px;font-weight:700;fill:#e0a23a}.le{font-size:18px;font-weight:700;fill:#ff7b72}.lg{font-size:18px;font-weight:700;fill:#bd9cff}.lt{font-size:18px;font-weight:400;fill:#e6edf3}.sh{font-size:18px;font-weight:700;fill:#e6edf3}</style>
+</defs>
+<rect width="1200" height="1210" fill="#0d1117"/>
+<text x="50" y="52" class="h">When the owner gets asked</text>
+<text x="50" y="88" class="s">AI agents decide technical questions from evidence. The owner gets the decisions a person has to make.</text>
+<rect x="40" y="173" width="250" height="110" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="54" y="206" class="t">A question</text>
+<text x="54" y="240" class="b">comes up during</text>
+<text x="54" y="264" class="b">the work</text>
+<polygon points="475,158 600,228 475,298 350,228" fill="#0d1117" stroke="#b6c0ca" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="475" y="223.5" class="dt" text-anchor="middle">On the owner's</text>
+<text x="475" y="245.5" class="dt" text-anchor="middle">approval list?</text>
+<path d="M290,228 L350,228" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<rect x="670" y="130" width="490" height="196" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="684" y="163" class="t">Agents decide from evidence</text>
+<text x="684" y="197" class="b">Technical choices the project's rules leave open:</text>
+<text x="684" y="221" class="b">frameworks, code libraries, names, file layout,</text>
+<text x="684" y="245" class="b">how to test, how to fix a bug, the order of tasks</text>
+<text x="684" y="269" class="b">in an approved plan. The reason is written down</text>
+<text x="684" y="293" class="b">with the change, which still goes through review.</text>
+<path d="M600,228 L670,228" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<text x="635" y="216" class="lf" text-anchor="middle">No</text>
+<path d="M475,298 L475,370" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<text x="489" y="336" class="lf">Yes</text>
+<rect x="40" y="370" width="1120" height="372" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="64" y="406" class="t">The approval list</text>
+<text x="251.655" y="406" class="m">Every item here goes to the owner. The owner can add, remove or change items.</text>
+<text x="64" y="448" class="sh">Needs the owner's approval</text>
+<polygon points="70,471 74,475 70,479 66,475" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="84" y="480" class="b">Anything users will see or experience</text>
+<polygon points="70,499 74,503 70,507 66,503" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="84" y="508" class="b">Spending above the agreed limits</text>
+<polygon points="70,527 74,531 70,535 66,531" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="84" y="536" class="b">Anything that cannot be undone</text>
+<polygon points="70,555 74,559 70,563 66,559" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="84" y="564" class="b">Publishing, sending, spending, speaking for the owner</text>
+<polygon points="70,583 74,587 70,591 66,587" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="84" y="592" class="b">Changes to the project's core rules</text>
+<polygon points="70,611 74,615 70,619 66,615" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="84" y="620" class="b">Sign-in, permissions, or data leaving the system</text>
+<polygon points="70,639 74,643 70,647 66,643" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="84" y="648" class="b">Screen changes, shown with screenshots before merging</text>
+<polygon points="70,667 74,671 70,675 66,671" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="84" y="676" class="b">The task list for every goal</text>
+<text x="624" y="448" class="sh">Ask before, even though it looks technical</text>
+<polygon points="630,471 634,475 630,479 626,475" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="644" y="480" class="b">Doing more than the task asked for</text>
+<polygon points="630,499 634,503 630,507 626,503" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="644" y="508" class="b">Adding outside code or a new service</text>
+<polygon points="630,527 634,531 630,535 626,531" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="644" y="536" class="b">Changing how other apps connect or how data is stored</text>
+<polygon points="630,555 634,559 630,563 626,559" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="644" y="564" class="b">Deleting user data or history</text>
+<polygon points="630,583 634,587 630,591 626,587" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="644" y="592" class="b">Keeping two pieces of code that do the same job</text>
+<text x="624" y="632" class="sh">Also goes to the owner</text>
+<polygon points="630,655 634,659 630,663 626,659" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="644" y="664" class="b">A second opinion's plan</text>
+<polygon points="630,683 634,687 630,691 626,687" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="644" y="692" class="b">A gap in the rules about what the product should do</text>
+<polygon points="630,711 634,715 630,719 626,715" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="644" y="720" class="b">A setup question saved for later that is now due</text>
+<polygon points="170,790 300,860 170,930 40,860" fill="#0d1117" stroke="#b6c0ca" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="170" y="855.5" class="dt" text-anchor="middle">Settled by an</text>
+<text x="170" y="877.5" class="dt" text-anchor="middle">earlier answer?</text>
+<path d="M170,742 L170,790" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<rect x="350" y="790" width="300" height="276" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="364" y="823" class="t">Decision card</text>
+<text x="364" y="857" class="b">One decision per card,</text>
+<text x="364" y="881" class="b">written in plain language:</text>
+<polygon points="370,906 374,910 370,914 366,910" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="384" y="915" class="b">Card number</text>
+<polygon points="370,931 374,935 370,939 366,935" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="384" y="940" class="b">Question, in one line</text>
+<polygon points="370,956 374,960 370,964 366,960" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="384" y="965" class="b">Why it needs a person</text>
+<polygon points="370,981 374,985 370,989 366,985" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="384" y="990" class="b">Options: two to four</text>
+<polygon points="370,1006 374,1010 370,1014 366,1010" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="384" y="1015" class="b">Recommendation</text>
+<polygon points="370,1031 374,1035 370,1039 366,1035" fill="#5b6571" stroke="#5b6571" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="384" y="1040" class="b">How to answer</text>
+<path d="M300,860 L350,860" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<text x="325" y="848" class="lf" text-anchor="middle">No</text>
+<rect x="700" y="790" width="220" height="160" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="714" y="823" class="t">Owner answers</text>
+<text x="714" y="857" class="b">Card by card, by</text>
+<text x="714" y="881" class="b">number and letter.</text>
+<text x="714" y="905" class="b">"Yes to all" does not</text>
+<text x="714" y="929" class="b">count for any card.</text>
+<path d="M650,860 L700,860" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<rect x="970" y="790" width="190" height="186" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="984" y="823" class="t">Recorded</text>
+<text x="984" y="857" class="b">Word for word and</text>
+<text x="984" y="881" class="b">dated. Applies to</text>
+<text x="984" y="905" class="b">that one question.</text>
+<text x="984" y="929" class="b">A correction is a</text>
+<text x="984" y="953" class="b">new entry.</text>
+<path d="M920,860 L970,860" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<rect x="40" y="980" width="260" height="186" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="54" y="1013" class="t">Not asked again</text>
+<text x="54" y="1047" class="b">An earlier answer</text>
+<text x="54" y="1071" class="b">clearly covers it. The</text>
+<text x="54" y="1095" class="b">agent applies it and</text>
+<text x="54" y="1119" class="b">says so in the next</text>
+<text x="54" y="1143" class="b">update to the owner.</text>
+<path d="M170,930 L170,980" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<text x="184" y="962" class="lf">Yes</text>
+</svg>

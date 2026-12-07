@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Who does what</title>
+<desc id="desc">Tandem&#x27;s roles: the owner, translator, coordinator, planner, builders, reviewer, final review, second opinion and the gate.</desc>
+<defs>
+<marker id="m-fwd" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#5ca2ff"/></marker>
+<marker id="m-loop" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#e0a23a"/></marker>
+<marker id="m-eject" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#ff7b72"/></marker>
+<marker id="m-learn" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#bd9cff"/></marker>
+<style>text{font-family:-apple-system, "Segoe UI", Helvetica, Arial, sans-serif}.h{font-size:32px;font-weight:700;fill:#e6edf3}.s{font-size:20px;font-weight:400;fill:#a3adb8}.t{font-size:20px;font-weight:700;fill:#e6edf3}.b{font-size:18px;font-weight:400;fill:#e6edf3}.m{font-size:18px;font-weight:400;fill:#a3adb8}.dt{font-size:18px;font-weight:700;fill:#e6edf3}.lf{font-size:18px;font-weight:700;fill:#5ca2ff}.ll{font-size:18px;font-weight:700;fill:#e0a23a}.le{font-size:18px;font-weight:700;fill:#ff7b72}.lg{font-size:18px;font-weight:700;fill:#bd9cff}.lt{font-size:18px;font-weight:400;fill:#e6edf3}.sh{font-size:18px;font-weight:700;fill:#e6edf3}</style>
+</defs>
+<rect width="1200" height="900" fill="#0d1117"/>
+<text x="50" y="52" class="h">Who does what</text>
+<text x="50" y="88" class="s">No role approves its own work. A test run, not an AI, decides what gets merged and released.</text>
+<rect x="40" y="140" width="360" height="160" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="54" y="173" class="t">Owner (a person)</text>
+<text x="54" y="207" class="b">Sets the goals, limits and rules.</text>
+<text x="54" y="231" class="b">Approves every task list and</text>
+<text x="54" y="255" class="b">answers decision cards.</text>
+<rect x="470" y="140" width="360" height="176" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="484" y="173" class="t">Translator</text>
+<text x="484" y="207" class="b">Turns reports into plain English and</text>
+<text x="484" y="231" class="b">questions into decision cards. Passes</text>
+<text x="484" y="255" class="b">answers back word for word.</text>
+<text x="484" y="291" class="m">Mid-range AI model</text>
+<path d="M400,205 L470,205" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<path d="M470,245 L400,245" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<rect x="470" y="372" width="360" height="210" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="484" y="405" class="t">Coordinator</text>
+<text x="484" y="439" class="b">Runs the work inside the owner's</text>
+<text x="484" y="463" class="b">limits: writes task instructions, starts</text>
+<text x="484" y="487" class="b">agents, sends review findings to the</text>
+<text x="484" y="511" class="b">right agent, merges finished work.</text>
+<text x="484" y="535" class="b">Never edits product code.</text>
+<text x="484" y="571" class="m">Strongest AI model</text>
+<path d="M620,316 L620,372" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<path d="M680,372 L680,316" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<rect x="890" y="140" width="270" height="442" rx="10" fill="#0d1117" stroke="#5b6571" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="904" y="173" class="t">Gate: automatic tests</text>
+<text x="904" y="207" class="b">A test run, never an</text>
+<text x="904" y="231" class="b">AI's opinion. The</text>
+<text x="904" y="255" class="b">same code gives the</text>
+<text x="904" y="279" class="b">same answer every</text>
+<text x="904" y="303" class="b">time.</text>
+<text x="904" y="351" class="b">Merging, releasing</text>
+<text x="904" y="375" class="b">and accepting work</text>
+<text x="904" y="399" class="b">rest on its result. An</text>
+<text x="904" y="423" class="b">AI may read it, never</text>
+<text x="904" y="447" class="b">overrule it.</text>
+<text x="904" y="483" class="m">Not an AI</text>
+<path d="M830,477 L890,477" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<rect x="30" y="650" width="210" height="220" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="44" y="683" class="t">Planner</text>
+<text x="44" y="717" class="b">Turns the goal into</text>
+<text x="44" y="741" class="b">a task list the</text>
+<text x="44" y="765" class="b">owner approves.</text>
+<text x="44" y="789" class="b">Writes no code.</text>
+<text x="44" y="825" class="m">Strongest AI model</text>
+<path d="M530,582 L135,650" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<rect x="262" y="650" width="210" height="220" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="276" y="683" class="t">Builders</text>
+<text x="276" y="717" class="b">One task each, in</text>
+<text x="276" y="741" class="b">its own copy of the</text>
+<text x="276" y="765" class="b">code. Edits only the</text>
+<text x="276" y="789" class="b">files it is assigned.</text>
+<text x="276" y="825" class="m">Mid-range AI model</text>
+<path d="M590,582 L367,650" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<rect x="494" y="650" width="210" height="220" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="508" y="683" class="t">Reviewer</text>
+<text x="508" y="717" class="b">Checks each task in</text>
+<text x="508" y="741" class="b">up to 3 rounds, by</text>
+<text x="508" y="765" class="b">its instructions.</text>
+<text x="508" y="789" class="b">Changes nothing.</text>
+<text x="508" y="825" class="m">Not the builder's</text>
+<text x="508" y="849" class="m">AI company</text>
+<path d="M650,582 L599,650" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<rect x="726" y="650" width="210" height="220" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="740" y="683" class="t">Final review</text>
+<text x="740" y="717" class="b">One last check of</text>
+<text x="740" y="741" class="b">the whole finished</text>
+<text x="740" y="765" class="b">change, up to 3 tries.</text>
+<text x="740" y="789" class="b">Changes nothing.</text>
+<text x="740" y="825" class="m">Not the builder's</text>
+<text x="740" y="849" class="m">AI company</text>
+<path d="M710,582 L831,650" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+<rect x="958" y="650" width="210" height="220" rx="10" fill="#161b22" stroke="#5b6571" stroke-width="2"/>
+<text x="972" y="683" class="t">Second opinion</text>
+<text x="972" y="717" class="b">Called when an</text>
+<text x="972" y="741" class="b">approach keeps</text>
+<text x="972" y="765" class="b">failing. A different</text>
+<text x="972" y="789" class="b">design, not a patch.</text>
+<text x="972" y="825" class="m">Strongest AI model,</text>
+<text x="972" y="849" class="m">not the one that tried</text>
+<path d="M770,582 L1063,650" fill="none" stroke="#5ca2ff" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
+</svg>
