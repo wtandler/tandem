@@ -7,8 +7,8 @@ loop a project adds must name its exit here or in `tandem/project/overrides.md`.
 ## 1. Build, review, fix (minutes)
 
 - **Cycle.** A builder builds a task. The reviewer checks it. If an Important finding is open, a fix
-  round runs and the reviewer checks again. When none is open, the final review runs on the exact
-  final commit.
+  round runs and the reviewer checks again. When none is open, a cheap check and then the final
+  review run on the exact final commit (`tandem/process/review.md`).
 - **Run by.** The coordinator, with the builder and the reviewer.
 - **Exit.** No Important finding open on the final commit, or a review reaches its cap. At the cap
   a second opinion proposes a different design and the owner decides (`tandem/process/review.md`).

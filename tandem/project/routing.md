@@ -19,16 +19,18 @@ was found, or it has no adapter, by hand (`tandem/adapters/manual/README.md`).
 
 | Job | Tier | Agent | Model | Effort |
 |---|---|---|---|---|
-| Coordinator | strongest planning model | | | |
+| Coordinator | mid-tier, named explicitly at start (`tandem/process/spend.md`) | | | |
 | Planner | strongest planning model | | | |
 | Builder | mid-tier builder; cheap mechanical model for mechanical tasks; a stronger tier by task risk (`tandem/process/spend.md`) | | | |
 | Reviewer | a model from a different lab than the builder, or the single-lab fallback in `tandem/process/roles/reviewer.md` | | | |
 | Final review | as `tandem/process/roles/final-review.md` sets | | | |
+| Check before final review | cheap mechanical model, from a different lab than the builder; with one lab, as `tandem/process/review.md` says, labelled weaker | | | |
 | Second opinion | a fresh model with no part in the failing approach | | | |
 | Translator | mid-tier | | | |
 
 The coordinator runs on whatever model the owner starts it with. Nothing in the process selects
-or checks it, so start it on the coordinator tier above and record the model in its row.
+or checks it. Start it with the model named explicitly, not the tool's default, which can be its
+most expensive model, and record the model in its row.
 
 Default until filled: the coordinator routes each job by tier from what is installed.
 <!-- ASK WHEN: first-dispatch-routing -->

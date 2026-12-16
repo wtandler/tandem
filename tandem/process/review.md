@@ -6,7 +6,10 @@ to the correctness review (`tandem/process/roles/reviewer.md`) and the final rev
 
 ## Tags
 
-Tag every finding.
+Report every finding, tagged, in the return form of the reviewer's role brief. The reviewer does
+not leave out a finding it judges minor; the coordinator filters after the review. Reason: a
+reviewer told to report only serious problems takes that literally and drops real ones it
+misjudged.
 
 **Important.** Only Important findings block a change. A finding is Important when it is one of:
 
@@ -26,6 +29,19 @@ records it as a follow-up in `tandem/project/plan.md`. The task does not fix it.
 
 If unsure between Important and Nit, test it: if the owner would be harmed or misled when this
 merges, it is Important. If it is a better way to do something that already works, it is a Nit.
+
+**Near a deadline.** This applies only when a deadline row in `tandem/project/goals.md` says
+scope gives if the date is at risk, and the open fixes would not all land before it. Then the
+coordinator may set aside a correctness review finding of the first kind above, wrong content or
+behavior, when it concerns a case an ordinary user does not meet in normal use and its effect is
+small, such as an awkward message rather than a wrong result a user would act on. It never sets
+aside a finding that involves security, permissions or lost data, a Fixed or Binding statement,
+missing evidence, the Must not list or work outside the spec, and never a final review finding.
+A set-aside finding is closed, not open. The coordinator notes it in the review record, beside
+the reviewer's return, which stays unchanged. It adds the finding to the spec's Records field as a
+follow-up, with the case and what a user would see, commits it before the final review
+(`tandem/process/records.md`), and lists it in the next owner report. Reason: near a deadline,
+fixing rare cases holds back the fixes users will notice.
 
 ## Where findings go
 
@@ -60,6 +76,18 @@ Each task has two reviews. Each keeps its own count and its own cap of three.
 | Final review | Every run: the whole diff from the base branch to the final commit, given the spec. | Three runs |
 
 - The final review runs only when the correctness review has no Important finding open.
+- **A cheap check first.** Before each final review run, a cheap model reads the whole diff
+  from the base branch against the spec. It comes from a different lab than the builder. With
+  one lab, it is a cheap model other than the builder's, or where there is none the single-lab
+  reviewer in `tandem/process/roles/reviewer.md`, labelled weaker. Its spec is the final
+  review spec (`tandem/process/task-spec.md`), with the Task line naming it the check before
+  final review and the Return field asking for the findings and the "Important open" line in
+  `tandem/process/roles/reviewer.md`. It is not a final review run and counts against neither
+  cap. Its Important findings are routed as "Where findings go" says. A fix takes a correctness
+  round on the new commits, so the correctness cap bounds the check. The coordinator adds the
+  check's record, with any finding closed by evidence, to the correctness review records the
+  final review reads. With no Important open, the final review runs. Reason: final review runs
+  are capped at three, and a run spent on a defect a cheap model would catch uses one of them.
 - A fix for a final review finding is a new commit. It takes a correctness round on the new
   commits, then a new final review run. Each counts against its own cap.
 - **Never repeat a finding.** A finding already raised is not raised again. A finding still
@@ -100,8 +128,9 @@ finding open on the commit that will merge, or on a commit whose verdicts carry 
 rules above. The coordinator then checks acceptance as `tandem/process/roles/coordinator.md` says.
 The coordinator records each review in the pull request, or where `tandem/process/records.md`
 puts it with no Git host, copied from the reviewer's return: commit, review, round or run, counts
-by tag, verdict, and each finding closed by evidence. The merge needs that record
-(`tandem/process/enforcement.md`).
+by tag, verdict, each finding closed by evidence, and each finding set aside near a deadline. A
+set-aside finding counts as closed when deciding whether Important is open. The merge needs that
+record (`tandem/process/enforcement.md`).
 
 ## Independence
 

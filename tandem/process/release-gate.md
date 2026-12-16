@@ -102,6 +102,11 @@ A red release stops the release loop (`tandem/process/loops.md`).
 5. While the release is red, land only changes that fix the failure. Other reviewed changes wait
    in the queue.
 6. Run the release again only after the fix has merged and the gate is green on the tree to ship.
+   Do it at once, without waiting for the next scheduled run: by hand, to the same target, where
+   `tandem/project/release.md` allows a release outside the schedule; otherwise by asking the
+   owner for it by decision card. Reason: step 5 holds every other merge while the release is
+   red, so waiting for the next scheduled run, such as the next night's, holds the queue until
+   then.
 
 ## Guidance: rehearse go-live on a practice copy
 

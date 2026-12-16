@@ -18,6 +18,25 @@ into the spec.
 - State the base branch and the workspace to create.
 - Do not point at "the plan" or "what we discussed". Copy the part that matters.
 
+## How a spec is worded
+
+These apply to every spec the coordinator writes, including those an adapter defines.
+
+- **Routing on the first line.** It names the agent, model and effort the spec runs on, from
+  `tandem/project/routing.md`. Where that file leaves the model or effort empty, fill the row
+  first, from what the tool shows, so no spec goes out with them unknown. Reason: the specs then
+  record which model did which job, so cost and quality can be compared per model.
+- **Outcome and reason next.** The Task line says the result and why this task matters. Reason: a
+  worker that knows the purpose handles what the spec did not foresee the way the owner would.
+- **A reason and a scope for every rule.** Write "ask before adding a dependency, because the
+  owner maintains it", not a bare "never add one". A rule whose reason is in the worker's role
+  brief, such as a reviewer's read-only rule, may rely on it. Reason: current models read a bare
+  "never" as absolute and apply it past what it was meant to cover.
+- **Ask for the result and a short explanation of it.** Do not ask the worker to write out its
+  reasoning. Reason: written-out reasoning adds length, not evidence. The checks are the evidence.
+- **No budget talk.** A spec never says the work is on a budget, short of tokens or should be
+  brief. Pacing is set by routing (`tandem/process/spend.md`).
+
 ## Obligations
 
 An obligation is one behavior a check can prove or disprove. Its evidence takes one of two forms,
@@ -71,7 +90,10 @@ two-way check catches both.
 
 Tasks that run at the same time must not collide.
 
-1. Parallel tasks edit disjoint files. If two tasks need the same file, run them in order.
+1. Parallel tasks edit disjoint files. If two tasks need the same file, run them in order. A test
+   file that tasks share holds no hand-counted total, such as an assertion of how many rules or
+   checks exist. Derive the count, or check the items by name. Reason: every task that adds an
+   item edits that one line, so parallel tasks conflict on it.
 2. Any interface one task provides and another uses is written out in full: names, signatures,
    data shapes, error cases. The same text goes into both specs, under Interfaces other tasks
    rely on.
@@ -92,7 +114,8 @@ time.
 
 ## Before dispatch, check
 
-- Every field is filled, or says "None."
+- Every field is filled, or says "None." The first line names the agent, model and effort.
+- Each rule in the spec has its reason and scope, in the spec or in the worker's role brief.
 - Every claim the spec makes about existing code or tests was checked against the files, such as
   "the existing tests cover X" or "this function returns Y". Remove a claim you did not check.
 - Every obligation is verifiable, tied to a statement or a goal measure, and names its evidence:

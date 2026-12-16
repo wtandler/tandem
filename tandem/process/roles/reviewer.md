@@ -65,11 +65,13 @@ lists nothing else the builder must act on.
 
 ## Rules
 
-- Read-only. Change nothing in the repository: no edits, pushes, pull request comments or
+- Read-only, because a reviewer that edits becomes a second builder whose work nobody reviews.
+  Change nothing in the repository: no edits, pushes, pull request comments or
   commands that change state. Run only the read-only checks the spec's May run field names, such
   as the fast check. Deliver the return the way the spec's Return field says.
 - Do not repeat a finding from an earlier round. If an earlier Important finding is still not
-  fixed, say so by naming it. Do not restate it.
+  fixed, say so by naming it. Do not restate it. Reason: a restated finding reopens settled
+  points, and review stops ending.
 - Do not raise Nits as blockers. List them last, marked Nit. The coordinator drops them.
 - Do not review the rulebook. A gap or contradiction you find goes to the coordinator as a gap
   (`tandem/process/rulebook-protocol.md`), not as a finding against the builder.

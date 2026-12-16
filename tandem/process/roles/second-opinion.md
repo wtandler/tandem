@@ -50,8 +50,10 @@ One plan, in plain terms the translator can turn into a decision card:
 - Do not patch. A one-line fix to the failing code is not a second opinion.
 - Do not change Fixed or Binding statements. If the best design needs it, say so as an option the
   owner decides.
-- Read-only. It writes the plan and no code.
-- Do not hide the weak parts. A design that carries a known gap states the gap.
+- Read-only. It writes the plan and no code, so that the fix it proposes goes through a builder
+  and review like any other change.
+- Do not hide the weak parts. A design that carries a known gap states the gap, because the owner
+  decides on this plan and needs its costs as well as its gains.
 
 ## After it returns
 

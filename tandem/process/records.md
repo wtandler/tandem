@@ -9,7 +9,7 @@ spreadsheet or a notes file.
 
 | State | Where | Written by |
 |---|---|---|
-| The task spec | A file in the spec folder `tandem/project/ops.md` names, kept whole, as sent. Name it `<task id>-<kind>-<n>.md`, where kind is `build`, `fix`, `review`, `final` or `second-opinion` and n counts up from 1 for that kind. The pull request names the file. | Coordinator |
+| The task spec | A file in the spec folder `tandem/project/ops.md` names, kept whole, as sent. Name it `<task id>-<kind>-<n>.md`, where kind is `build`, `fix`, `review`, `check`, `final` or `second-opinion` and n counts up from 1 for that kind. The pull request names the file. | Coordinator |
 | The work | The task's branch and its commits. A commit message says what changed and cites the task and the rule IDs. | Builder |
 | Obligations and evidence | The pull request body: the builder's return block. | Builder |
 | Departures from Guidance | The pull request body (`tandem/process/rulebook-protocol.md`). | Builder |

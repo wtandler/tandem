@@ -40,8 +40,8 @@ spec everything else the worker needs (`tandem/process/spec-discipline.md`).
 | `tandem/process/failures.md` | When a command, check or release fails. |
 | `tandem/process/decisions.md` | Before anything goes to the owner. |
 | `tandem/process/handoff.md` | When the translator or the coordinator sees context running long. |
-| `tandem/process/spend.md` | Before any paid run. |
-| `tandem/process/ops.md` | Before a heavy job and after a merge. |
+| `tandem/process/spend.md` | Before any paid run, before starting a batch of workers, and at the first wake each day. |
+| `tandem/process/ops.md` | Before a heavy job, after a merge, at the start of each goal, and at the first wake each week. |
 | `tandem/process/records.md` | When deciding where a piece of state is written. |
 | `tandem/process/learning.md` | When a task ends in a stop, a failure or an owner correction. |
 | `tandem/process/enforcement.md` | At setup review, and before the first merge. |
