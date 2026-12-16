@@ -41,8 +41,9 @@ check it. Do not copy specs, logs or long reasoning.
    owner message not yet answered.
 6. **Open failures.** Each failure under diagnosis: what failed, which diagnosis step it is at,
    and what is known.
-7. **Paid runs.** Any run in progress, approved, or waiting for approval, with its estimate and
-   hard stop (`tandem/process/spend.md`).
+7. **Paid runs and usage.** Any run in progress, approved, or waiting for approval, with its
+   estimate and hard stop; and the last usage reading, when it was taken and the level in force,
+   from its record (`tandem/process/records.md`).
 8. **Promises.** Anything the coordinator told the owner would happen, and by when.
 9. **Next step.** One concrete action the fresh coordinator takes first.
 
@@ -72,5 +73,20 @@ The fresh coordinator starts from the handoff and the records, not from the old 
 6. Do the next step. Then report to the owner through the translator, naming any item that
    differed between the handoff and the records.
 
-The old coordinator does not act after the handoff. A worker report that arrives for it goes to
-the fresh coordinator.
+## One coordinator at a time
+
+One session at a time acts as coordinator. The old coordinator does not act after the handoff. A
+worker report that arrives for it goes to the fresh coordinator. Reason: two coordinators start
+the same task twice, answer one worker two ways and merge out of order.
+
+When another session covers for the coordinator for a time, handing back is a handoff like any
+other: the covering session writes one and stops. The coordinator that takes over again then:
+
+1. Reconciles every outstanding job, meaning each running worker, open pull request and pending
+   card, against its record. A worker that still reports to the covering session is pointed at
+   the current coordinator, through the orchestrator or, in manual mode, by the person running
+   the sessions (`tandem/adapters/manual/README.md`). Do not restart a job whose earlier run may
+   still be working. A paid run started again needs a new card (`tandem/process/spend.md`).
+2. Tells the owner through the translator, in one line, which session is now the coordinator.
+3. Closes the covering session and any older coordinator sessions, or asks the person running
+   them to, so none acts on a stale view.

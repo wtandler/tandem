@@ -33,8 +33,8 @@ guide for the installed version.
    reports whether the app is ready.
 2. Open the project's main worktree in Orca. This is the worktree on the main branch.
 3. Start a coding agent in that worktree, on the coordinator tier in `tandem/project/routing.md`
-   (the strongest planning model). It is the coordinator. Orca does not pick its model; the model
-   you start it with is the one it runs on. Give it this instruction:
+   (the mid-tier model). It is the coordinator. Orca does not pick its model; the model you start
+   it with is the one it runs on, so name it explicitly. Give it this instruction:
 
    > Read AGENTS.md. Then read tandem/process/roles/coordinator.md and
    > tandem/adapters/orca/coordinator.md.

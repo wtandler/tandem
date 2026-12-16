@@ -83,7 +83,8 @@ A fix round goes to the builder: paste the fix round spec into the builder's ses
 session is gone, start a new one in the same worktree and give it the original spec and the fix
 round spec.
 
-The final review runs the same way, on the exact final commit, in a fresh session. The coordinator
+The check before final review and the final review run the same way, each on the exact final
+commit, in a fresh session. The coordinator
 records its result in the pull request, or in the record the project's branch protection reads
 (`tandem/process/roles/final-review.md`).
 

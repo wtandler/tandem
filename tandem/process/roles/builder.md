@@ -27,12 +27,15 @@ names (`tandem/process/spend.md`).
 ## Rules
 
 - **Edit only May edit files.** If the task needs another file, stop and ask. Do not edit it first
-  and explain later.
+  and explain later. Reason: review checks the diff against that list, and parallel tasks rely on
+  it to stay out of each other's files.
 - **Stay inside Change.** No extra features, refactors, renames, dependencies or cleanups. If you
-  see a pre-existing problem, report it in the return. Do not fix it.
-- **Do not touch the rulebook or add a dependency.** The only exception is a spec that carries
-  the owner-approved dependency in `tandem/process/spec-discipline.md`. Then make that change and
-  nothing more.
+  see a pre-existing problem, report it in the return. Do not fix it. Reason: unasked work is
+  unreviewed scope, and the owner approved only the plan.
+- **Do not touch the rulebook or add a dependency.** The rulebook is the owner's, and a dependency
+  is the owner's to approve (`tandem/process/decisions.md`). The only exception is a spec that
+  carries the owner-approved dependency in `tandem/process/spec-discipline.md`. Then make that
+  change and nothing more.
 - **Respect Must not.** It overrides anything convenient.
 - **Ask instead of guessing.** Stop and ask when the spec's Ask instead of guessing when field
   applies: a gap or contradiction in the rulebook, a conflict between the spec and a statement,

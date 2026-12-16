@@ -56,12 +56,12 @@ orca orchestration worker-start --environment local --task <task_id> \
   --agent <agent> --model <model> --effort <effort> <worktree flags from the table>
 ```
 
-`--effort` needs `--model`. If the row leaves both empty, leave both out.
+`--effort` needs `--model`. A row left empty is filled first (`tandem/process/spec-discipline.md`).
 
 | Job | Worktree flags |
 |---|---|
 | Builder | `--worktree new-child --name <task id> --base-branch <main branch>`. One new child worktree per builder. |
-| Correctness review, final review | One read-only worktree per reviewer role per task, reused by every round or run. The first: `--worktree new-child --name <task id>-review` (or `-final`) `--base-branch <the builder's branch>`. Later ones: `--worktree path:<its path>`, no creation flags, after `git -C <its path> checkout --detach <full commit ID>`. The spec names that commit. |
+| Correctness review, check before final review, final review | One read-only worktree per reviewer role per task, reused by every round or run. The check uses the final review's. The first: `--worktree new-child --name <task id>-review` (or `-final`) `--base-branch <the builder's branch>`. Later ones: `--worktree path:<its path>`, no creation flags, after `git -C <its path> checkout --detach <full commit ID>`. The spec names that commit. |
 | Planner, second opinion, routine pass | `--worktree current`. They write no code. |
 
 The builder's branch name is in its return (`tandem/adapters/orca/task-spec.md`). The reviewer's

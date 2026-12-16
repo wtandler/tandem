@@ -32,10 +32,11 @@ fallback in `tandem/process/roles/reviewer.md` (`tandem/project/routing.md`).
 1. The commit under review is the branch head. Confirm the ID.
 2. Every obligation in the spec has the evidence `tandem/process/spec-discipline.md` allows: a
    test that passed on this commit, or the manual check the spec names, with what was seen.
-3. Each earlier Important finding is one of two kinds in the correctness review record. One
+3. Each earlier Important finding is one of three kinds in the correctness review record. One
    marked fixed is fixed in the code, not only marked so. One closed by evidence comes with a
    command and its output: check that evidence against this commit, and reopen the finding only
-   if the evidence is wrong (`tandem/process/review.md`).
+   if the evidence is wrong. One set aside near a deadline is a follow-up in the spec's Records
+   field and meets the limits for setting aside (`tandem/process/review.md`).
 4. No file outside May edit changed, except the record changes the spec's Records field lists.
    Check each of those against its source and accept exactly those. Any other file outside May
    edit is a finding. No behavior outside Change was added.
@@ -54,8 +55,9 @@ Final review
 Run: <n>
 Commit: <full ID>
 Reviewer: <tier and lab>
-Findings: Important <n>, Nit <n>, Pre-existing <n>
+Counts: Important <n>, Nit <n>, Pre-existing <n>
 Verdict: no Important open   |   Important open (list)
+Findings: <each finding, tagged, in the form in tandem/process/roles/reviewer.md; or None>
 ```
 
 A verdict of "no Important open" counts only for the commit it names, or a commit its verdict
@@ -64,11 +66,13 @@ fix round, counted as `tandem/process/review.md` says.
 
 ## Rules
 
-- Read-only. It changes nothing in the repository: no edits, pushes or merges. It runs only the
+- Read-only, because a reviewer that edits becomes a builder whose work nobody reviews. It
+  changes nothing in the repository: no edits, pushes or merges. It runs only the
   checks its spec's May run field names. It delivers its return the way the spec's Return field
   says.
 - It does not re-argue findings the correctness review already closed, unless the code shows they
   are not fixed.
-- It does not pass a task on the builder's say-so or on a summary.
+- It does not pass a task on the builder's say-so or on a summary. A summary is a claim, and the
+  review exists to check claims against the commit.
 - It does not replace the gate. A green gate on the exact commit is a separate requirement
   (`tandem/process/roles/gate.md`).

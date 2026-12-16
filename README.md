@@ -95,6 +95,14 @@ To take a new version, follow `tandem/setup/update.md`. It replaces the process,
 files and leaves your project files alone. `CHANGELOG.md` says what changed and whether projects
 must act.
 
+## Tandem Lite, for work that is not software
+
+`tandem-lite/` is a short version for people who use an AI assistant's project feature to produce
+documents, analysis and presentations. Its rules are about 480 words, because they are pasted into
+every project. It keeps plan approval, decision cards, evidence and review by a model from another
+company, and leaves out everything that needs code. Nothing enforces it. Start with
+`tandem-lite/README.md`.
+
 ## Where it comes from
 
 Tandem comes from the system in [Agent Build System](https://winslowtandler.com/projects/ai-agent-build-system), a write-up by Winslow Tandler.

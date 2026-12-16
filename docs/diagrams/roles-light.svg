@@ -31,7 +31,7 @@
 <text x="484" y="487" class="b">agents, sends review findings to the</text>
 <text x="484" y="511" class="b">right agent, merges finished work.</text>
 <text x="484" y="535" class="b">Never edits product code.</text>
-<text x="484" y="571" class="m">Strongest AI model</text>
+<text x="484" y="571" class="m">Mid-range AI model</text>
 <path d="M620,316 L620,372" fill="none" stroke="#0f5bc4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
 <path d="M680,372 L680,316" fill="none" stroke="#0f5bc4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m-fwd)"/>
 <rect x="890" y="140" width="270" height="442" rx="10" fill="#ffffff" stroke="#8d96a0" stroke-width="2" stroke-dasharray="8 6"/>

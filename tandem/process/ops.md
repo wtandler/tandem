@@ -78,3 +78,18 @@ Removing the working copy leaves its branch in place.
 Name the exact paths. Do not use a pattern that can reach outside the workspace. List what you will
 remove and its size first. Note what was removed and how much space it freed in the task's record
 (`tandem/process/records.md`).
+
+## Workspace sweep
+
+Cleanup after merge never reaches a workspace whose task stopped, failed or was replaced. At the
+start of each goal and at the coordinator's first wake each week, list every workspace in the
+workspace folder and put each in one of three groups:
+
+1. **Finished and saved.** Its task has landed, and it passes every check in "Removing a whole
+   workspace" above. Remove it as that section says.
+2. **Live.** A worker, a review, an open pull request or a waiting job still uses it. Keep it.
+3. **Neither.** Keep it, and list it for the owner through the translator: its path, its branch,
+   and what in it is not on the main branch. The owner decides.
+
+Reason: workspaces from stopped tasks fill the disk, and one that is not saved may hold the only
+copy of some work.

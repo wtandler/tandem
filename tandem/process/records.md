@@ -9,7 +9,7 @@ spreadsheet or a notes file.
 
 | State | Where | Written by |
 |---|---|---|
-| The task spec | A file in the spec folder `tandem/project/ops.md` names, kept whole, as sent. Name it `<task id>-<kind>-<n>.md`, where kind is `build`, `fix`, `review`, `final` or `second-opinion` and n counts up from 1 for that kind. The pull request names the file. | Coordinator |
+| The task spec | A file in the spec folder `tandem/project/ops.md` names, kept whole, as sent. Name it `<task id>-<kind>-<n>.md`, where kind is `build`, `fix`, `review`, `check`, `final` or `second-opinion` and n counts up from 1 for that kind. The pull request names the file. | Coordinator |
 | The work | The task's branch and its commits. A commit message says what changed and cites the task and the rule IDs. | Builder |
 | Obligations and evidence | The pull request body: the builder's return block. | Builder |
 | Departures from Guidance | The pull request body (`tandem/process/rulebook-protocol.md`). | Builder |
@@ -24,6 +24,7 @@ spreadsheet or a notes file.
 | Departures from the process | `tandem/project/overrides.md` | Coordinator, with the owner's reason |
 | Gate commands and the known-gaps baseline | `tandem/project/gate.md` | Coordinator, baseline entries only on the owner's decision |
 | A snapshot for the next coordinator | A handoff file outside the repository (`tandem/process/handoff.md`) | Coordinator |
+| Usage readings | `usage.md` in the handoff folder `tandem/project/ops.md` names: one line per reading, with its time, the figure or "unreadable", and the level in force (`tandem/process/spend.md`). Add lines; do not rewrite. | Coordinator |
 
 ## Rules
 
@@ -111,5 +112,5 @@ the pull request. If it is state about the work, use the pull request. If it is 
 project's direction, use `plan.md`. If it is a rule, it is a lesson
 (`tandem/process/learning.md`) or a rulebook statement (`tandem/process/rulebook-protocol.md`).
 Do not start a new file. Spec files, with the return and gate files a project with no Git host
-keeps beside them, and handoff files are the only files the process adds, in the folders
-`tandem/project/ops.md` names.
+keeps beside them, handoff files and the usage file are the only files the process adds, in the
+folders `tandem/project/ops.md` names.

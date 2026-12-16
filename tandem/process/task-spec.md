@@ -7,15 +7,14 @@ The worker has no access to the coordinator's memory, so the filled spec is ever
 The rules for filling it are in `tandem/process/spec-discipline.md`. A filled spec is kept as a
 record (`tandem/process/records.md`).
 
-An orchestrator or manual setup adds its own delivery fields around these. The fields here are
-the same in both.
+An orchestrator or manual setup adds delivery fields around these. These fields stay the same.
 
 ## Builder spec
 
 ```text
-Task: <id> - <one-sentence outcome a person can check>
+Routing: <agent, model and effort from tandem/project/routing.md; tier, and why if above mid-tier>
+Task: <id> - <one-sentence outcome a person can check>. Why: <what it is for, in one sentence>
 Workspace: <path of the isolated workspace to create, the branch name, and the base branch>
-Routing: <the tier this task runs on, and the reason when it is above the mid-tier builder>
 Read first: <files to read in full, and the rule IDs to read in the rulebook>
 Change: <the behavior to build, described by what it does, not by code to write>
 Obligations:
@@ -30,8 +29,8 @@ Records: <the record changes the coordinator will add to this task's pull reques
   source, such as a follow-up in tandem/project/plan.md; or None. Never the Landed line, which is
   written after the merge. The builder does not make them (tandem/process/records.md)>
 Must not: <edit any file not in May edit; change the rulebook; add a dependency; add behavior
-  outside Change; plus anything task-specific. An owner-approved change drops only its own item
-  and cites its decision entry (tandem/process/spec-discipline.md)>
+  outside Change; plus anything task-specific, with its reason. An owner-approved change drops
+  only its own item and cites its decision entry (tandem/process/spec-discipline.md)>
 Done when: <the fast check command passes; each obligation has its evidence; a draft pull
   request is open for the branch, or with no Git host the work is committed on the local branch
   (tandem/process/records.md)>
@@ -65,7 +64,8 @@ Status is `done` only if every obligation reads `verified`.
 ## Fix round spec
 
 ```text
-Task: <id> - fix round <n> for the findings below
+Routing: <agent, model and effort from tandem/project/routing.md>
+Task: <id> - fix round <n> for the findings below. Why: <what this task is for, one sentence>
 Workspace: <the existing branch and workspace of the task>
 Read first: the original task spec for <id>; the findings below; the files they name, in full
 Change: <fix each finding. For each, also find and fix the same defect elsewhere in May edit
@@ -90,20 +90,18 @@ Ask instead of guessing when: <as in the original spec; also a finding that cann
 Any obligation you did not verify means this task failed.
 ```
 
-A finding with no file and line is a design finding. It goes back to the builder with the
-original spec, not into a fix round (`tandem/process/review.md`).
-
 ## Correctness review spec
 
 ```text
-Task: <id> - correctness review, round <n>
+Routing: <agent, model and effort from tandem/project/routing.md>
+Task: <id> - correctness review, round <n>. Why: <what this task is for, one sentence>
 Workspace: read-only access to <repository> at <full commit ID>
 Read first: the builder spec for <id>, attached in full; the builder's return for the commits
   under review, attached in full, a claim to check; the rulebook statements the spec cites
 Review: <round 1: the whole diff from <base> to <commit>.
   Round 2 or later: only the commits from <last reviewed commit> to <commit>.>
-Earlier findings: <none | each earlier finding with its tag and its status: open, fixed, or
-  closed by evidence with the command and its output. Do not repeat them.>
+Earlier findings: <none | each earlier finding with its tag and its status: open, fixed, set
+  aside near a deadline, or closed by evidence with the command and output. Do not repeat them.>
 May run: <none | the read-only checks the reviewer may run, as exact commands, such as the fast
   check. A read-only check changes no tracked file.>
 Checks: each obligation has the evidence the spec names; nothing missing; nothing extra; Must
@@ -121,7 +119,8 @@ Ask instead of guessing when: the spec is unclear about what was required; a rul
 ## Final review spec
 
 ```text
-Task: <id> - final review, run <n>
+Routing: <agent, model and effort from tandem/project/routing.md>
+Task: <id> - final review, run <n>. Why: <what this task is for, one sentence>
 Workspace: read-only access to <repository> at <full commit ID>
 Read first: the builder spec for <id>, attached in full; the correctness review records; every
   builder return for the task, from the build and each fix round, attached in full with the
@@ -143,7 +142,8 @@ Ask instead of guessing when: the commit under review is not the branch head; th
 ## Second opinion spec
 
 ```text
-Task: <id> - second opinion on <the failing approach, in one sentence>
+Routing: <agent, model and effort from tandem/project/routing.md>
+Task: <id> - second opinion on <the failing approach, in one sentence>. Why: <what it is for>
 Workspace: read-only access to <repository> at <commit ID>
 Read first: the original spec; the rulebook statements <IDs>; the history attached below; the code
   at <files>

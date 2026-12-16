@@ -28,6 +28,8 @@ The coordinator writes it fresh for each pass. It holds everything the pass need
 reads nothing else.
 
 ```text
+Routing: <agent, model and effort from the routine pass row in tandem/project/routing.md>
+Task: routine pass - <what this pass must settle>. Why: <what waits on it, one sentence>
 Base branch: <main branch>
 Required check: <the check name, from tandem/project/gate.md>
 Merge method: <merge | squash | rebase>

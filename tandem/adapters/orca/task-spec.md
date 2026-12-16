@@ -109,6 +109,7 @@ Ask instead of guessing when: <the process list>. <the ask text above>
 
 ## Planner
 
-The planner has no template. Its spec names the goal, the files in its brief and the limits the
-coordinator holds. It runs in the coordinator's worktree and writes nothing there. Its Return
+The planner has no template. Its spec opens with the Routing line and the Task line with its why
+(`tandem/process/spec-discipline.md`), then names the goal, the files in its brief and the limits
+the coordinator holds. It runs in the coordinator's worktree and writes nothing there. Its Return
 field uses the text above, with the task list as the body. It uses the same ask text.

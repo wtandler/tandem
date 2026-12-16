@@ -61,14 +61,51 @@ tiers. Start from the cheapest tier that does the job.
 - Mechanical work, such as moving files, formatting and narrow edits, goes to the cheap
   mechanical model.
 - Building from a clear spec goes to the mid-tier builder.
+- Coordinating goes to the mid-tier model, named explicitly when the coordinator is started.
+  Reason: a tool's default model can be its most expensive one, and the coordinator runs longer
+  than any other role.
 - Planning and second opinions go to the strongest planning model.
 - **The one escalation rule.** The coordinator may route a task to a stronger tier, up to the
   strongest, for its risk, such as a delicate change to sign-in or stored data, or because a
   cheaper model failed it and the failure was read and diagnosed (`tandem/process/failures.md`).
   It writes the reason in the spec's Routing field.
 
-Usage limits on a subscription are a cost too. Concurrency never exceeds the figure in
-`budget.md`.
+## Pace by routing
+
+Pace the work only through routing: which model each job runs on, how many workers run at once, and
+which jobs start. Concurrency never exceeds the figure in `budget.md`. No spec or message tells a
+worker about allowance, budget or remaining usage, or asks it to save its own effort: to use fewer
+tokens, read less, review less or keep its work brief. Reason: an agent told to save effort cuts
+corners it does not report, such as a skipped check or a shorter review. Limits the work itself
+must respect are not pacing: a spec still states a paid run's hard stop or the owner's cost limit
+where the task needs it. The coordinator, the translator and the owner pass usage figures among
+themselves as records; the rule covers the workers they start.
+
+## Watch usage every day
+
+Check usage against the limit at the coordinator's first wake each day and before starting a
+batch of workers. Reason: a limit found too late stops work mid-task, often before the reviews
+that let it land. The limit depends on how the project pays for models:
+
+- **Subscription.** The limit is the plan's usage allowance, often counted per week. Track how
+  much is used and when it resets, as `budget.md` records.
+- **Pay per token.** The limit is the monthly model-use ceiling in `budget.md`, and each model
+  counts at its own price. Set a spending cap with the provider as the hard stop.
+
+A project that uses both watches each limit for the jobs that draw on it. At the levels in
+`budget.md`, step down:
+
+1. **First level.** Route no build task above the mid-tier builder. Reviews and checks keep the
+   tier their role needs. A plan or second opinion that is due goes to the owner as a decision
+   card: start it now, or wait for the reset.
+2. **Second level.** Start no new build task. Reviews, checks and fix rounds for work already
+   built go on, including a new session for a fix round whose builder session is gone, and so
+   does the coordinator. Tell the owner what waits and until when.
+
+Read usage from a command or page the agent can read without credentials, or ask the owner for
+the figure in the next report. Until a new figure or a reset arrives, keep the highest level
+last known to apply, and never less than the first level. Unknown is not zero. Write each reading,
+and each failed one, where `tandem/process/records.md` says; the level in force is read from there.
 
 ## Waiting costs nothing
 
