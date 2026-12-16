@@ -4,7 +4,7 @@ One entry per tagged version. Each says what changed in `tandem/process/`, `tand
 `tandem/adapters/`, and whether projects must act. A project reads the entries after its own
 version when it updates (`tandem/setup/update.md`).
 
-## Next version (unreleased)
+## 0.2.0
 
 Lessons from running the process on a real build, and a light version for work that is not
 software.
