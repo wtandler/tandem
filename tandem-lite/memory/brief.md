@@ -20,7 +20,7 @@ when the owner says so.
 
 <!-- Sources, people, topics or actions the work must not touch. -->
 
-## Needs the owner's approval
+## Approval list
 
 Anything that costs money, speaks for the owner outside this project, or cannot be undone.
 

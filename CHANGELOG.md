@@ -19,9 +19,10 @@ software.
 - Process: reviewers report every finding and the coordinator filters; a cheap check from a
   different lab runs before each final review run; near a deadline where the owner said scope
   gives, rare-case findings may be set aside as follow-ups (`tandem/process/review.md`).
-- Process: one coordinator at a time, with a hand-back after temporary cover, and handoffs
-  carry the last usage reading (`tandem/process/handoff.md`); a workspace sweep in three groups (`tandem/process/ops.md`); a
-  release run by hand once a fix for a red release lands (`tandem/process/release-gate.md`).
+- Process: one coordinator at a time, with a hand-back after temporary cover, and handoffs carry
+  the last usage reading (`tandem/process/handoff.md`); a workspace sweep in three groups
+  (`tandem/process/ops.md`); a release run by hand once a fix for a red release lands
+  (`tandem/process/release-gate.md`).
 - Adapters: the Orca coordinator starts on the mid-tier model; both adapters place the new check.
 - New: `tandem-lite/`, one page of rules, four memory files, an optional translator and a setup
   page, for documents and analysis made in an assistant's project feature. It enforces nothing.
@@ -32,7 +33,7 @@ to the mid-tier model, named explicitly, and add the row "Check before final rev
 `tandem/project/budget.md`: add the "Usage levels" section, filling how the project pays and any
 allowance from the owner's spend answer in `tandem/project/decisions.md`, with the default levels.
 
-## 0.1.0 (unreleased)
+## 0.1.0
 
 First version.
 

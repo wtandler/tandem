@@ -42,8 +42,8 @@ check it. Do not copy specs, logs or long reasoning.
 6. **Open failures.** Each failure under diagnosis: what failed, which diagnosis step it is at,
    and what is known.
 7. **Paid runs and usage.** Any run in progress, approved, or waiting for approval, with its
-   estimate and hard stop; and the last usage reading, when it was taken and the level in force
-   (`tandem/process/spend.md`).
+   estimate and hard stop; and the last usage reading, when it was taken and the level in force,
+   from its record (`tandem/process/records.md`).
 8. **Promises.** Anything the coordinator told the owner would happen, and by when.
 9. **Next step.** One concrete action the fresh coordinator takes first.
 

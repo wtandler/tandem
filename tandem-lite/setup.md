@@ -48,13 +48,14 @@ when you hover over it
 ([Choosing a model](https://docs.github.com/en/copilot/how-tos/github-copilot-app/choose-a-model)).
 GitHub lists models from several companies; which ones you see depends on your Copilot plan and
 your organization's settings. Choose the model by name for both the working session and the
-checker, so you know they come from different companies. If the app chooses models for you, you
+checker, so their main models come from different companies. If the app chooses models for you, you
 cannot be sure of that. GitHub notes that the model shown is the main agent's, not that of any
-helper agents it used, and a project can start sessions of its own. Open each session from the
-Overview and hover over a response to see its model. If you cannot tell which company's models did
-the writing, treat the check as the weaker, same-company kind. With only one company's models, use
-a different model from that company; the result is labelled weaker. With only one model, the check
-cannot run, and tasks stay unverified.
+helper agents it used, and a project can start sessions of its own. So ask the checker to do the
+check itself rather than hand it to helpers, and open each working session from the Overview and
+hover over a response to see its model. If you cannot tell which model did the writing, the check
+cannot be shown to come from a different model, so the task stays unverified until you can. With
+only one company's models, use a different model from that company; the result is labelled weaker.
+With only one model, the check cannot run, and tasks stay unverified.
 
 ## What keeps the rules
 

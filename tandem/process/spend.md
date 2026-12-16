@@ -104,8 +104,8 @@ A project that uses both watches each limit for the jobs that draw on it. At the
 
 Read usage from a command or page the agent can read without credentials, or ask the owner for
 the figure in the next report. Until a new figure or a reset arrives, keep the highest level
-last known to apply, and never less than the first level. Unknown is not zero. Each handoff carries
-the last reading (`tandem/process/handoff.md`).
+last known to apply, and never less than the first level. Unknown is not zero. Write each reading,
+and each failed one, where `tandem/process/records.md` says; the level in force is read from there.
 
 ## Waiting costs nothing
 
