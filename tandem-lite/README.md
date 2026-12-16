@@ -11,15 +11,15 @@ model.
 
 ## What is in the folder
 
-- `tandem-lite/instructions.md`: one page of rules. Paste it into a project's first message and
-  keep it in the project as a file. Each rule carries its reason.
+- `tandem-lite/instructions.md`: the rules, about 480 words. Paste them into a project's first
+  message and keep them in the project as a file. Each rule carries its reason.
 - `tandem-lite/memory/`: four short files the assistant keeps current. The brief says what the
   project is for. The plan holds the approved tasks and their status. The decisions file holds the
   owner's answers word for word; entries are only ever added. The lessons file holds rules learned
   from mistakes.
 - `tandem-lite/translator.md`: an optional second session that turns the assistant's reports
   into plain language.
-- `tandem-lite/setup.md`: one page, with the three questions the assistant asks at the start.
+- `tandem-lite/setup.md`: setup, with the three questions the assistant asks at the start.
 
 ## What evidence means here
 
@@ -43,6 +43,6 @@ evidence yourself before anything leaves the project.
 
 ## Keep the rules short
 
-The instruction block is one page on purpose. It is pasted into every project, and a long block
-collects rules that contradict each other. Put a project's own rules in its brief, and lessons in
-its lessons file, not in the block.
+The instruction block is short on purpose, about 480 words. It is pasted into every project, and a
+long block drifts into rules that contradict each other. Put a project's own rules in its brief,
+and lessons in its lessons file, not in the block.

@@ -24,8 +24,9 @@ software.
   (`tandem/process/ops.md`); a release run by hand once a fix for a red release lands
   (`tandem/process/release-gate.md`).
 - Adapters: the Orca coordinator starts on the mid-tier model; both adapters place the new check.
-- New: `tandem-lite/`, one page of rules, four memory files, an optional translator and a setup
-  page, for documents and analysis made in an assistant's project feature. It enforces nothing.
+- New: `tandem-lite/`, a block of rules of about 480 words, four memory files, an optional
+  translator and a setup guide, for documents and analysis made in an assistant's project
+  feature. It enforces nothing.
 
 Projects must act: yes. Update does not write project files, so `tandem/setup/update.md` turns
 these into proposed edits for the owner. In `tandem/project/routing.md`: set the coordinator row
