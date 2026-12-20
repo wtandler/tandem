@@ -56,7 +56,9 @@ Return: <as above, with the builder return block and --files-modified>
 Ask instead of guessing when: <the process list>. <the ask text above>
 ```
 
-The coordinator reads the branch name from the return's `Branch and pull request` line.
+For `tandem/process/acceptance-tests.md`, use `ask` for the baseline handoff and wait for
+`reply` before building. The coordinator reads the branch name from the return's
+`Branch and pull request` line.
 
 ## Fix round spec
 
@@ -79,7 +81,7 @@ Workspace: The review worktree for task <id>, checked out at <full commit ID>. U
   read, and to run the commands under May run. Before you read anything, confirm that HEAD is
   <full commit ID>. If it is not, ask instead of reviewing.
 May run: <as the process template says, or None>
-Return: <as above, with the findings, counts by tag and the "Important open" line>
+Return: <as above, with the "Important open" line and commit first, then counts and findings>
 Ask instead of guessing when: <the process list>. <the ask text above>
 ```
 

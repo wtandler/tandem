@@ -61,6 +61,9 @@ Start as many builders as are ready, up to the concurrency in `tandem/project/bu
 each running session in `tandem/project/plan.md` under In progress: task, branch, worktree path.
 No orchestrator holds that list.
 
+For a task under `tandem/process/acceptance-tests.md`, carry the builder's baseline request
+and the coordinator's answer between sessions before implementation.
+
 ### 4. The return is the wake-up
 
 The builder ends by printing its return block as its last message. The person pastes the block
@@ -98,7 +101,9 @@ is not a pass (`tandem/process/roles/gate.md`).
 
 The coordinator tells the person when a change is ready to merge, or merges it itself if its tool
 can and the owner's standing permissions allow. Landing rules are in
-`tandem/process/release-gate.md`. After a merge, clean up as `tandem/process/ops.md` says.
+`tandem/process/release-gate.md`. Whoever merges runs the landing check in
+`tandem/process/acceptance-tests.md` on the commit to merge. After a merge, clean up as
+`tandem/process/ops.md` says.
 `git worktree remove <path>` removes a worktree the cleanup rules allow you to remove.
 
 ### 8. Mechanical steps

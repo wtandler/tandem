@@ -44,7 +44,8 @@ loop a project adds must name its exit here or in `tandem/project/overrides.md`.
 - **Cycle.** Every exit and every stop from the other loops is a lesson candidate: a review that hit
   the cap, a failed release, an owner correction, a rule that was missing. The coordinator writes
   each real lesson as a dated rule in `tandem/project/learnings.md`. Who reads it is in
-  `tandem/process/learning.md`.
+  `tandem/process/learning.md`. At the start of each goal use that file to review repeat
+  mistakes and audit the instructions before planning.
 - **Run by.** The coordinator.
 - **Exit.** A lesson is either written as a rule or recorded as not worth one. A lesson about the
   process rather than the product goes upstream (`tandem/process/learning.md`).

@@ -53,9 +53,11 @@ at a time.
    resolution or any edit needs review (`tandem/process/review.md`).
 3. Run the release gate on the updated head. The update is a new commit, so the earlier gate
    result no longer matches it.
-4. Merge only when the required check is green on that exact head and the review record names
+4. Confirm the required check is green on that exact head and the review record names
    that same head, or a commit below it whose results carry to it (`tandem/process/records.md`).
-5. Update the next change and repeat.
+5. Run the landing check in `tandem/process/acceptance-tests.md`, even when earlier verdicts
+   or gate results carry forward. Merge that exact head only if it passes.
+6. Update the next change and repeat.
 
 If a change fails after its update, it leaves the queue and goes back to the build loop
 (`tandem/process/loops.md`). The change behind it moves up.
@@ -65,7 +67,8 @@ If a change fails after its update, it leaves the queue and goes back to the bui
 Before pushing, look at what CI already has queued and which pending changes touch the same
 files. Then:
 
-- Batch compatible work into one final candidate. Keep intermediate branches as drafts so they
+- Keep locked changes separate as `tandem/process/acceptance-tests.md` requires.
+  Batch other compatible work into one final candidate. Keep intermediate branches as drafts so they
   do not each start a full run.
 - Cancel only redundant runs of your own work, such as a run for a commit you have since
   replaced.

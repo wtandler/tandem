@@ -19,6 +19,7 @@ fallback in `tandem/process/roles/reviewer.md` (`tandem/project/routing.md`).
 
 ## Reads
 
+- `tandem/process/reviewer-rulebook.md` for the shared checks and finding format.
 - The task spec.
 - The exact final commit, named by its full ID, and the diff from the base branch.
 - The record of the correctness review, to confirm each earlier Important finding is closed.
@@ -51,13 +52,13 @@ Return the result in this form. The coordinator copies it into the pull request,
 equivalent record the project's branch protection reads (`tandem/process/enforcement.md`).
 
 ```
+Verdict: no Important open   |   Important open (list)
+Commit: <full ID>
 Final review
 Run: <n>
-Commit: <full ID>
 Reviewer: <tier and lab>
 Counts: Important <n>, Nit <n>, Pre-existing <n>
-Verdict: no Important open   |   Important open (list)
-Findings: <each finding, tagged, in the form in tandem/process/roles/reviewer.md; or None>
+Findings: <use tandem/process/reviewer-rulebook.md, including its clean result when none>
 ```
 
 A verdict of "no Important open" counts only for the commit it names, or a commit its verdict

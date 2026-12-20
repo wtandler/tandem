@@ -33,6 +33,8 @@ Task: routine pass - <what this pass must settle>. Why: <what waits on it, one s
 Base branch: <main branch>
 Required check: <the check name, from tandem/project/gate.md>
 Merge method: <merge | squash | rebase>
+Landing check: <exact command per change and coordinator-approved baseline or explicit None
+  for the baseline, under tandem/process/acceptance-tests.md>
 Queue, in merge order:
   1. <pull request number>, branch <name>, approved head <full commit ID or none>
   2. <...>
@@ -63,7 +65,8 @@ case that fits:
    the old approval no longer holds. The coordinator approves the new head and adds it to the
    review record (`tandem/process/review.md`).
 4. **The required check is green on the head, the review record in the pull request names the
-   same full commit ID with no Important open, and the head is the approved head.** Merge it.
+   same full commit ID with no Important open, and the head is the approved head.** Run the
+   landing check on that ID. Hand back any refusal or missing input. Only on success merge it.
    On GitHub, `gh pr merge <number> --match-head-commit <approved head>` with the merge method
    from the spec. This is the step for this pass.
 5. **The required check has not finished.** Stop walking. Later pull requests wait for this one,

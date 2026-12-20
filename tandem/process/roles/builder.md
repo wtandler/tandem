@@ -15,13 +15,14 @@ names (`tandem/process/spend.md`).
 ## Does
 
 1. Create the workspace and branch the spec names. Work only there.
-2. Read, then build the Change as the spec describes it.
+2. Read the spec. When Acceptance test applies, follow `tandem/process/acceptance-tests.md`
+   through baseline approval. Then build the Change as the spec describes it.
 3. Write tests that prove each obligation. A test proves an obligation only if it fails when the
    behavior is wrong. A test that passes regardless is a defect. An obligation the spec marks for a
    manual check gets that check instead (`tandem/process/spec-discipline.md`).
 4. Run the fast check named in Done when. Run each command exactly as written.
-5. Open a draft pull request for the branch. With no Git host, commit on the local branch and
-   push nothing (`tandem/process/records.md`).
+5. Update the draft pull request, or open one if needed. With no Git host, commit on the local
+   branch and push nothing (`tandem/process/records.md`).
 6. Return the block the spec's Return field defines.
 
 ## Rules

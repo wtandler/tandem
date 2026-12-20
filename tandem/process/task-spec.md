@@ -22,6 +22,8 @@ Obligations:
   O2: <behavior> (rule <ID>). Manual check: <what to do and what must be seen>, only where no
     test can check it
   O3: <...>
+Acceptance test: <example or reported fault, test name, command, expected result, protected
+  paths and any existing test. Wait for approval under tandem/process/acceptance-tests.md>
 Interfaces other tasks rely on: <names, signatures and formats this task provides or uses,
   written out in full and identical in the other task's spec; or None>
 May edit: <exact list of files>
@@ -54,6 +56,7 @@ Obligations:
   O1: verified | unverified. Evidence: <test name, command and result; or, for a manual check,
     what was done and what was seen>
   O2: <...>
+Acceptance test: <baseline ID and results before the change and on this commit, with gaps>
 Files changed: <list>. Outside May edit: none | <list and why>
 Pre-existing problems seen: <none | list, not fixed>
 Questions: <none | list>
@@ -78,7 +81,7 @@ Obligations:
   O2: <...>
   O3: every obligation of the original spec still holds
 Interfaces other tasks rely on: <as in the original spec, unchanged; or None>
-May edit: <the original list>
+May edit: <original list except locked paths. Give baseline ID and protected paths here>
 Must not: <as in the original spec; make any change unrelated to the defect class of a finding
   below; reopen a finding marked Nit or Pre-existing>
 Done when: <the fast check passes; each finding has its evidence; the branch is pushed, or
@@ -96,8 +99,8 @@ Any obligation you did not verify means this task failed.
 Routing: <agent, model and effort from tandem/project/routing.md>
 Task: <id> - correctness review, round <n>. Why: <what this task is for, one sentence>
 Workspace: read-only access to <repository> at <full commit ID>
-Read first: the builder spec for <id>, attached in full; the builder's return for the commits
-  under review, attached in full, a claim to check; the rulebook statements the spec cites
+Read first: tandem/process/reviewer-rulebook.md, full builder spec and cited statements,
+  full builder return to verify, <approved baseline ID, paths and result or None>
 Review: <round 1: the whole diff from <base> to <commit>.
   Round 2 or later: only the commits from <last reviewed commit> to <commit>.>
 Earlier findings: <none | each earlier finding with its tag and its status: open, fixed, set
@@ -107,11 +110,9 @@ May run: <none | the read-only checks the reviewer may run, as exact commands, s
 Checks: each obligation has the evidence the spec names; nothing missing; nothing extra; Must
   not holds; cited statements are met; interfaces match; nothing wrong or unsafe; the builder's
   return matches the diff
-Tags: Important, Nit, Pre-existing, as defined in tandem/process/review.md
 Must not: change anything in the repository; push; comment on the pull request; repeat an
   earlier finding; raise a Nit as a blocker
-Return: findings in the form in tandem/process/roles/reviewer.md; counts by tag; the line
-  "Important open: yes | no" for the reviewed commit
+Return: the verdict, commit, counts and findings in tandem/process/roles/reviewer.md
 Ask instead of guessing when: the spec is unclear about what was required; a rulebook gap or
   contradiction appears
 ```
@@ -122,9 +123,9 @@ Ask instead of guessing when: the spec is unclear about what was required; a rul
 Routing: <agent, model and effort from tandem/project/routing.md>
 Task: <id> - final review, run <n>. Why: <what this task is for, one sentence>
 Workspace: read-only access to <repository> at <full commit ID>
-Read first: the builder spec for <id>, attached in full; the correctness review records; every
-  builder return for the task, from the build and each fix round, attached in full with the
-  checks the builder ran and their output
+Read first: tandem/process/reviewer-rulebook.md, full builder spec and correctness records,
+  all build and fix returns in full with commands and output, <approved baseline ID, paths
+  and result on this commit or None>
 Review: the whole diff from <base> to <full commit ID>, and the fast check output for that commit
   (every run, tandem/process/review.md)
 May run: <none | as in the correctness review spec>

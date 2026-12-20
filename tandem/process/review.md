@@ -6,10 +6,8 @@ to the correctness review (`tandem/process/roles/reviewer.md`) and the final rev
 
 ## Tags
 
-Report every finding, tagged, in the return form of the reviewer's role brief. The reviewer does
-not leave out a finding it judges minor; the coordinator filters after the review. Reason: a
-reviewer told to report only serious problems takes that literally and drops real ones it
-misjudged.
+Name `tandem/process/reviewer-rulebook.md` in every review brief. It gives the checks and
+finding format. This file defines the tags and what happens to each.
 
 **Important.** Only Important findings block a change. A finding is Important when it is one of:
 
@@ -81,7 +79,7 @@ Each task has two reviews. Each keeps its own count and its own cap of three.
   one lab, it is a cheap model other than the builder's, or where there is none the single-lab
   reviewer in `tandem/process/roles/reviewer.md`, labelled weaker. Its spec is the final
   review spec (`tandem/process/task-spec.md`), with the Task line naming it the check before
-  final review and the Return field asking for the findings and the "Important open" line in
+  final review and the Return field using the correctness review return in
   `tandem/process/roles/reviewer.md`. It is not a final review run and counts against neither
   cap. Its Important findings are routed as "Where findings go" says. A fix takes a correctness
   round on the new commits, so the correctness cap bounds the check. The coordinator adds the

@@ -156,4 +156,5 @@ Where `tandem/project/brief.md` records no Git host, work lands as `tandem/proce
 says. Builders and fix rounds commit on their worktree branch and push nothing. Save each return
 and review record from `worker_done` in the spec folder as it arrives. Write record-only commits
 in your own worktree, on the main branch, never on a task branch. When the owner approves a
-task's merge, run `git merge --no-ff <branch>` there, then write its Landed line.
+task's merge, apply `tandem/process/acceptance-tests.md` there, then merge the checked commit
+as `tandem/process/records.md` says and write the Landed line.

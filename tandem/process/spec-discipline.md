@@ -47,6 +47,9 @@ and only these:
   spec names it: what to do and what must be seen. The builder records what it did and what it
   saw.
 
+For each new user-visible task, fill Acceptance test and put
+`tandem/process/acceptance-tests.md` in Read first. Keep its protected paths in the fix spec.
+
 Both reviews check the form the spec names. The gate runs either way.
 
 - Write each as an observable result: "A signed-out request to a private page returns the sign-in
@@ -114,7 +117,7 @@ time.
 
 ## Before dispatch, check
 
-- Every field is filled, or says "None." The first line names the agent, model and effort.
+- Every field is filled, or says "None." Line one gives the agent, model and effort.
 - Each rule in the spec has its reason and scope, in the spec or in the worker's role brief.
 - Every claim the spec makes about existing code or tests was checked against the files, such as
   "the existing tests cover X" or "this function returns Y". Remove a claim you did not check.

@@ -13,6 +13,7 @@ file that mentions the fallback points here.
 
 ## Reads
 
+- `tandem/process/reviewer-rulebook.md` for the shared checks and finding format.
 - The builder's task spec, in full. It is the standard for the review.
 - The diff under review. Round 1 reads the whole task diff against the base branch. Round 2 and
   later read only the commits added since the last reviewed commit.
@@ -46,23 +47,6 @@ Check each of these against the spec, one by one:
 7. **Evidence.** The builder's return matches the diff. A claim with no matching change or test
    output is a finding.
 
-## Findings
-
-Tag every finding Important, Nit or Pre-existing as defined in `tandem/process/review.md`. Report
-a finding in this form:
-
-```
-Tag: Important
-Where: <file>:<line>   or   design
-What: <what is wrong, in one or two sentences>
-Why it blocks: <which kind of Important it is>
-Evidence: <the line, test or output that shows it>
-```
-
-Use `Where: design` when the problem is the approach or a misreading of intent, so that no single
-line fixes it. Give each finding once. Do not pad: a review with no Important finding says so and
-lists nothing else the builder must act on.
-
 ## Rules
 
 - Read-only, because a reviewer that edits becomes a second builder whose work nobody reviews.
@@ -79,5 +63,5 @@ lists nothing else the builder must act on.
 
 ## Return
 
-The findings list, a count by tag, and one line: `Important open: yes` or `Important open: no`,
-for the commit you reviewed. Name that commit by its full ID.
+Start with `Important open: yes` or `Important open: no` and the full commit ID. Follow with
+counts and findings as `tandem/process/reviewer-rulebook.md` says.

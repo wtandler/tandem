@@ -27,7 +27,8 @@ builder it reviews, except under the single-lab fallback in `tandem/process/role
 ## The cycle
 
 1. **Goal.** Take the goal from the owner (through the translator). Write it to `goals.md` if it is
-   new. Start the planner (`tandem/process/roles/planner.md`).
+   new. Review repeat mistakes and instructions (`tandem/process/learning.md`), then start
+   the planner (`tandem/process/roles/planner.md`).
 2. **Plan gate.** Show the owner the summary of the planner's task list that
    `tandem/process/roles/translator.md` describes. Nothing starts until the owner approves it.
    Record the approval in `tandem/project/decisions.md` and the full list in
@@ -37,6 +38,7 @@ builder it reviews, except under the single-lab fallback in `tandem/process/role
    before any of those tasks starts.
 4. **Dispatch.** Start every ready worker, up to the concurrency limit. Then end the turn.
 5. **Wake.** Act when a worker reports, a check finishes, a question arrives or the owner answers.
+   Handle the builder's test handoff under `tandem/process/acceptance-tests.md` before it builds.
    Never poll, sleep in a loop or re-check a worker that has not reported.
 6. **Review.** Send each finished task to the reviewer and route the result as
    `tandem/process/review.md` says.
@@ -54,7 +56,8 @@ Accept a task only when all three hold:
 - The final review has no Important finding open, on the exact commit that will merge or on one
   whose verdict carries to it (`tandem/process/review.md`).
 - The builder's return holds evidence for every obligation in the spec, and the coordinator has
-  checked each piece of evidence against the diff and the check output.
+  checked each piece of evidence against the diff and the check output, including the approved
+  acceptance test on the final head (`tandem/process/acceptance-tests.md`).
 
 Never accept on a summary. A task with one unverified obligation failed. Send it back.
 
@@ -88,7 +91,7 @@ owns the procedure.
 - Second opinion: when a trigger in `tandem/process/roles/second-opinion.md` fires.
 - Handoff: `tandem/process/handoff.md`.
 - Cleanup and disk checks: `tandem/process/ops.md`.
-- Lessons from stops, failures and corrections: `tandem/process/learning.md`.
+- Lessons, repeat mistakes and instruction audits: `tandem/process/learning.md`.
 - Where state is written: `tandem/process/records.md`.
 
 The coordinator may write `tandem/project/` records (plan, decisions, routing, learnings, ideas,

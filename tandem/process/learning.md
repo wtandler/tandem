@@ -3,6 +3,48 @@
 The learning loop (`tandem/process/loops.md`) turns a failure into a written rule so the same
 failure does not happen twice.
 
+## Review repeat mistakes
+
+At the start of each goal, the coordinator looks back over work merged since the last pass.
+For the first pass use the completed work available. Record the range in
+`tandem/project/plan.md` so the next pass knows where to start. A task can pass its review
+while the same defect keeps turning up on other tasks.
+
+1. Read the findings from all rounds, including fixes before merge, alongside the diffs, test
+   output and decisions. Keep a link to each example. Mark missing evidence and exclude
+   disproved claims. A clean final verdict alone hides the mistakes the fixes removed.
+2. Group by what went wrong and what check would have caught it. Count distinct tasks affected,
+   once per group, even when several reviewers saw it. Rank repeats by reach and harm. Compare
+   with the previous pass to see which returned despite a check.
+3. For each repeat, try the smallest wrong behavior against the existing checks. Find out
+   whether a test is missing, passes for the wrong reason or never runs. Where a test cannot
+   decide, write a question a reviewer can answer from evidence.
+4. Use the lesson form below. Put any reviewer question in the next relevant review spec. Propose
+   missing or stronger tests as test-only work through the plan gate. Show that each catches
+   the old fault and passes on the fix. If the fault is still present, report it separately.
+5. Close the pass with the range, groups, evidence, checks and outstanding work in the plan,
+   even if no mistake repeated. Next time, check whether those changes caught the same fault.
+
+## Audit the instructions
+
+On the same pass, check the instructions agents actually receive. Copies of a rule can drift
+apart. A shorter version can quietly change who must do what.
+
+1. Trace each role's reading order from the entry file through the briefs, templates and
+   linked rules. Include instructions inserted by the tool. Note what each role sees twice
+   and what it never sees.
+2. For each proposed cut, put the original beside the shorter wording and cite the decision,
+   incident or rule it serves. Cut empty introductions, stale counts and repeated explanations.
+   Replace a duplicate with a pointer only if that reader can follow it when the rule applies.
+3. Compare who acts, what triggers the action, what must be read and when, the order of steps,
+   limits, exceptions, evidence and who may approve. Try a case inside the rule and one just
+   outside it against both texts. Check links and anything a tool reads by name. Keep exact
+   quotes, decision references and the reason a rule exists.
+4. Keep the original wherever the answer changes or is unclear. Send any proposed change of
+   meaning separately to the owner. Show the cuts by file with their reasons and the checks
+   made. Route project edits under `tandem/process/records.md`. Leave fixed Tandem files
+   alone and use the upstream process below for lessons about them.
+
 ## What is a lesson candidate
 
 A stop or a correction in any loop: a review that reached the cap, a failed release, a failed

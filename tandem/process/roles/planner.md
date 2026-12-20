@@ -23,6 +23,8 @@ A task list. For each task:
 - **Outcome.** One sentence a person can check.
 - **Rule IDs.** The statements the task implements or must not break, cited by ID.
 - **Obligations.** Specific behaviors the task's tests must prove. Each is pass or fail.
+- **Acceptance test.** For a user-visible change, give the example and test in
+  `tandem/process/acceptance-tests.md`.
 - **Files.** The exact files the task may edit.
 - **Interfaces.** Names, signatures and formats this task provides or relies on. Where another
   task relies on them, or tasks run in parallel, write the exact names and types in full, so the

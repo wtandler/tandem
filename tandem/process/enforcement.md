@@ -11,6 +11,7 @@ because agents cannot be trusted to enforce rules on themselves.
 |---|---|
 | A review is recorded before merge | The merge is blocked unless a review record exists for the exact head commit, or for a commit below it whose results carry to it (`tandem/process/records.md`, `tandem/process/roles/final-review.md`). |
 | The required check is green on the exact head | The merge is blocked unless the release gate check passed on the head commit (`tandem/process/release-gate.md`). |
+| Locked tests stay unchanged | Require the landing check in `tandem/process/acceptance-tests.md` as part of the gate on the proposed head. |
 | The branch is current | The merge is blocked unless the branch contains the latest base branch. |
 | Work goes through a pull request | Direct pushes to the main branch are rejected for everyone, including administrators. |
 
@@ -83,9 +84,9 @@ an approval only with a comment that says `record-only: no review`.
 
 ## Other Git hosts
 
-Look for these five controls under other names. Together they cover the four rules in the table
+Look for these five controls under other names. Together they cover the rules in the table
 above. The protected branch and the required pull or merge request cover "work goes through a
-pull request". The required check covers "green on the exact head". The up-to-date rule covers
+pull request". The required check covers the exact head and locked tests. The up-to-date rule covers
 "the branch is current". The approval rules cover "a review is recorded before merge", where
 reviews are recorded as approvals.
 
@@ -110,7 +111,9 @@ without admin rights and without bypass rights, so no agent can lift the protect
 After the setup, read the rule back. Then confirm the merge is blocked for each of these: a pull
 request with a failing or missing check, and a pull request with a green check and no review
 record or approval. Do not test the push block by pushing to the main branch. Read the setting
-instead. Record the result in `tandem/project/gate.md`.
+instead. On a disposable branch, confirm the landing check accepts an unchanged test and
+blocks an edited test, a removed fixture, an unrelated baseline and a missing required record.
+Record the command and results in `tandem/project/gate.md`.
 
 ## Without enforcement
 
@@ -118,8 +121,8 @@ If the host cannot enforce a control, or the project has no Git host, the rule b
 Say so to the owner, and make the owner the merge step: the coordinator does not merge on its
 own. The owner merges, or tells the coordinator to merge that one change, after checking that the
 review record names the head commit and that the required check passed on it. Without a host,
-merges are local. Record-only commits need no owner step in either case
-(`tandem/process/records.md`).
+merges are local. Whoever merges must run the landing check. Record-only commits need no owner
+step in either case (`tandem/process/records.md`).
 
 ## What stays a habit
 

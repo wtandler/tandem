@@ -4,6 +4,16 @@ One entry per tagged version. Each says what changed in `tandem/process/`, `tand
 `tandem/adapters/`, and whether projects must act. A project reads the entries after its own
 version when it updates (`tandem/setup/update.md`).
 
+## 0.3.0
+
+All reviewers use one rulebook. New user-visible tasks start with an acceptance test that
+stays fixed through merge. The learning loop now looks for repeat mistakes and checks which
+instructions can be shortened without changing a rule.
+
+Projects must act. Propose a task to add the landing check in `tandem/process/acceptance-tests.md`
+to every merge route and record it in `tandem/project/gate.md`. Follow
+`tandem/process/enforcement.md` for the owner settings and the checks to try.
+
 ## 0.2.0
 
 Lessons from running the process on a real build, and a light version for work that is not
